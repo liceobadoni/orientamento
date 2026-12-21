@@ -540,21 +540,31 @@
             <p class="text-slate-600 text-lg">Prenota la tua partecipazione alle attività di orientamento in presenza.</p>
         </div>
 
-        <!-- SERATA NUOVO INDIRIZZO LOGISTICA -->
-        <div id="serata-logistica" class="scroll-mt-28 md:scroll-mt-36 bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-xl transition-all mt-6 flex flex-col md:flex-row items-center justify-between gap-6">
+<!-- SCHEDA NUOVO INDIRIZZO LOGISTICA (PDF) -->
+        <div id="scheda-logistica" class="scroll-mt-28 md:scroll-mt-36 bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-xl transition-all mt-6 flex flex-col lg:flex-row items-center justify-between gap-6">
             <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-6">
                 <div class="w-16 h-16 rounded-2xl bg-badoni-primary text-badoni-secondary flex items-center justify-center text-3xl font-bold shrink-0">
                     <i class="fa-solid fa-truck-fast"></i>
                 </div>
                 <div>
-                    <h3 class="text-2xl font-bold text-badoni-primary">NUOVO INDIRIZZO LOGISTICA</h3>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-badoni-secondary/20 text-badoni-primary uppercase tracking-wider mb-2">
+                        <i class="fa-solid fa-file-pdf"></i> Nuovo Indirizzo • Scheda PDF
+                    </span>
+                    <h3 class="text-2xl font-bold text-badoni-primary">Trasporti e Logistica</h3>
                     <p class="text-slate-600 text-sm mt-2 leading-relaxed max-w-2xl">
-                        <strong class="text-badoni-primary">Lunedì 14 dicembre</strong> vi aspettiamo a scuola per la presentazione ufficiale del nuovo indirizzo di Logistica. Un incontro dedicato a studenti e famiglie per scoprire materie, sbocchi professionali e opportunità di un settore moderno e strategico. Vi aspettiamo!
+                        Scarica la presentazione sintetica del nuovo indirizzo: materie e quadro orario (con laboratorio in compresenza fin dal 1° anno), competenze digitali e progettuali (CAD, gestionali, RFID) e sbocchi dopo il diploma tra lavoro, ITS Academy e università.
                     </p>
                 </div>
             </div>
-            <div class="bg-slate-100 text-badoni-primary border border-slate-200 px-6 py-3 rounded-xl font-bold text-sm text-center whitespace-nowrap shrink-0">
-                <i class="fa-solid fa-calendar-day text-badoni-secondary mr-1.5"></i> Lunedì 14 dicembre
+
+            <!-- Pulsanti Download / Apertura PDF -->
+            <div class="flex flex-col sm:flex-row lg:flex-col gap-3 w-full sm:w-auto shrink-0">
+                <a href="./scheda-logistica.pdf" download="Scheda-Logistica-Badoni.pdf" class="inline-flex items-center justify-center gap-2 bg-badoni-secondary text-badoni-primary hover:brightness-110 px-6 py-3.5 rounded-xl font-extrabold text-sm text-center shadow-md transition-all hover:scale-105 whitespace-nowrap">
+                    <i class="fa-solid fa-download"></i> Scarica la scheda (PDF)
+                </a>
+                <a href="./scheda-logistica.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-badoni-primary border border-slate-200 px-6 py-2.5 rounded-xl font-bold text-sm text-center transition-colors whitespace-nowrap">
+                    <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i> Sfoglia nel browser
+                </a>
             </div>
         </div>
 
